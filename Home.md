@@ -1,3 +1,26 @@
 # Network Basic
 
 #### 12/10(화, 20:00~21:00) 
+[01. 웹 브라우저가 메시지를 만든다.](https://github.com/chwyym/Network/wiki/01.--%EC%9B%B9-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EA%B0%80-%EB%A9%94%EC%8B%9C%EC%A7%80%EB%A5%BC-%EB%A7%8C%EB%93%A0%EB%8B%A4.-(%EC%9B%B9-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98-%EB%82%B4%EB%B6%80%ED%83%90%ED%97%98))
+
+<i>Story 01. HTTP 리퀘스트 메시지를 작성한다. - 채한움 </i><br>
+<i>Story 02. 웹 서버의 IP 주소를 DNS 서버에 조회한다. - 채한움</i> <br>
+<i>Story 03. 전 세계의 DNS 서버가 연대한다. - 윤영민</i> <br>
+<i>Story 04. 프로토콜 스택에 메시지 송신을 의뢰한다. - 윤영민</i> <br>
+
+#### 12/26(목, 13:00~17:00)
+[02. TCP IP의 데이터를 전기 신호로 만들어 보낸다.](https://github.com/chwyym/Network/wiki/02.-TCP-IP%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%A0%84%EA%B8%B0-%EC%8B%A0%ED%98%B8%EB%A1%9C-%EB%A7%8C%EB%93%A4%EC%96%B4-%EB%B3%B4%EB%82%B8%EB%8B%A4.)
+
+<i>Story 01. 소켓을 작성한다. - 채한움</i> <br>
+<i>Story 02. 서버에 접속한다. - 채한움</i> <br>
+<i>Story 03. 데이터를 송/수신한다. - 채한움</i> <br>
+<i>Story 04. 서버에서 연결을 끊어 소켓을 말소한다. - 윤영민</i><br>
+<i>Story 05. IP와 이더넷의 패킷 송/수신동작. - 윤영민</i><br>
+
+#### 1/2(목, 20:00~21:30)
+[03. 케이블의 앞은 LAN 기기였다.](https://github.com/chwyym/Network/wiki/03.-%EC%BC%80%EC%9D%B4%EB%B8%94%EC%9D%98-%EC%95%9E%EC%9D%80-LAN-%EA%B8%B0%EA%B8%B0%EC%98%80%EB%8B%A4.)
+
+<i>Story 01. 케이블과 리피터, 허브 속을 신호가 흘러간다. - 채한움 </i><br>
+<i>Story 02. 스위칭 허브의 패킷 중계 동작 - 채한움</i> <br>
+<i>Story 03. 라우터의 패킷 중계 동작 - 윤영민</i> <br>
+<i>Story 04. 라우터의 부가 기능 - 윤영민</i> <br>
